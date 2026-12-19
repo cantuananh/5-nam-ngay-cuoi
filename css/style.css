@@ -197,7 +197,7 @@ body.ready .hero__content > *:nth-child(6) { transition-delay: 1.25s; }
 .hscroll__swipe { display: none; }
 .hscroll__track { display: flex; gap: 34px; padding: 0 6vw 0 calc(6vw + 420px); align-items: center; will-change: transform; margin-top: 8vh; }
 .film { flex: 0 0 auto; margin: 0; }
-.film .ph { height: 58vh; aspect-ratio: 2 / 3; background: #3a2d2b; }
+.film .ph { height: 58vh; width: calc(58vh * 2 / 3); background: #3a2d2b; }
 .film:nth-child(3n+2) { transform: translateY(-5vh); }
 .film:nth-child(3n) { transform: translateY(4vh); }
 .film figcaption { font-family: var(--script); font-size: 1.3rem; color: var(--gold-soft); margin-top: 10px; min-height: 1.6em; }
@@ -415,7 +415,7 @@ body.dark-zone .dots a { border-color: var(--gold-soft); }
   .hscroll__track { transform: none !important; padding: 0 24px; overflow-x: auto; scroll-snap-type: x mandatory; margin-top: 0; gap: 16px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
   .hscroll__track::-webkit-scrollbar { display: none; }
   .film { scroll-snap-align: center; }
-  .film .ph { height: 62vh; max-height: 520px; }
+  .film .ph { width: 72vw; height: calc(72vw * 3 / 2); max-width: 340px; max-height: 510px; }
   .film:nth-child(n) { transform: none; }
   .hscroll__progress { display: none; }
   .hscroll__intro p.hscroll__swipe { display: block; margin-top: 14px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-soft); animation: breathe 2.4s ease-in-out infinite; }

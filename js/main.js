@@ -6,7 +6,7 @@
   const groups = {}; // nhóm ảnh cho lightbox
 
   /* ---------- tạo ô ảnh ---------- */
-  function photo(src, cap, group) {
+  function photo(src, cap, group, eager) {
     const g = (groups[group] = groups[group] || []);
     const idx = g.push({ src, cap: cap || "" }) - 1;
     const d = document.createElement("div");
@@ -14,7 +14,7 @@
     d.dataset.group = group;
     d.dataset.idx = idx;
     const img = new Image();
-    img.loading = "lazy";
+    img.loading = eager ? "eager" : "lazy";
     img.decoding = "async";
     img.alt = cap || "Kỷ niệm của nhà mình";
     img.src = src;
@@ -47,7 +47,7 @@
   const track = $("#filmTrack");
   C.filmStrip.forEach((p) => {
     const f = el("figure", "film");
-    f.appendChild(photo(p.src, p.cap, "film"));
+    f.appendChild(photo(p.src, p.cap, "film", true));
     f.appendChild(el("figcaption", null, p.cap || ""));
     track.appendChild(f);
   });
