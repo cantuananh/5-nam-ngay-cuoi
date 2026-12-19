@@ -110,7 +110,9 @@ body.ready .hero__bg img { transform: scale(1.02); }
 .hero__veil { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,20,20,.25) 0%, rgba(40,20,20,.15) 40%, rgba(40,20,20,.55) 100%); }
 .hero__content { position: relative; z-index: 2; padding: 0 20px; text-shadow: 0 2px 24px rgba(0,0,0,.25); }
 .hero__kicker { font-size: .78rem; letter-spacing: .4em; text-transform: uppercase; opacity: .9; }
-.hero__title { font-family: var(--serif); font-weight: 300; font-size: clamp(3rem, 10vw, 7.2rem); line-height: 1; margin: 18px 0 22px; }
+.hero__names { font-family: var(--script); font-size: clamp(1.7rem, 4.6vw, 2.4rem); margin-top: 10px; line-height: 1.2; }
+.hero__names span, .finale__names span { font-family: var(--serif); font-style: italic; opacity: .8; margin: 0 .2em; }
+.hero__title { font-family: var(--serif); font-weight: 300; font-size: clamp(3rem, 10vw, 7.2rem); line-height: 1; margin: 8px 0 22px; }
 .hero__title span { display: block; }
 .hero__title em { font-weight: 400; }
 .hero__dates { display: flex; align-items: center; justify-content: center; gap: 16px; font-family: var(--serif); font-size: clamp(1.05rem, 2.6vw, 1.4rem); letter-spacing: .18em; }
@@ -126,6 +128,7 @@ body.ready .hero__content > *:nth-child(2) { transition-delay: .25s; }
 body.ready .hero__content > *:nth-child(3) { transition-delay: .5s; }
 body.ready .hero__content > *:nth-child(4) { transition-delay: .75s; }
 body.ready .hero__content > *:nth-child(5) { transition-delay: 1s; }
+body.ready .hero__content > *:nth-child(6) { transition-delay: 1.25s; }
 .scroll-cue { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); width: 26px; height: 42px; border: 1.5px solid rgba(255,255,255,.8); border-radius: 14px; z-index: 2; }
 .scroll-cue span { position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: #fff; animation: cue 1.8s infinite; }
 
@@ -335,6 +338,7 @@ body.ready .hero__content > *:nth-child(5) { transition-delay: 1s; }
 .tn__arrow { font-family: var(--serif); font-size: 2.4rem; color: var(--gold); }
 .finale__title { font-family: var(--serif); font-weight: 300; font-size: clamp(2.6rem, 8vw, 5.4rem); line-height: 1.05; }
 .finale__title em { color: var(--wine); }
+.finale__names { font-family: var(--script); font-size: clamp(1.8rem, 5vw, 2.6rem); color: var(--rose); margin-top: 18px; }
 .finale__text { color: var(--ink-soft); margin-top: 24px; font-size: 1.05rem; }
 .finale__love { font-family: var(--script); font-size: clamp(2.4rem, 7vw, 3.6rem); color: var(--rose); margin-top: 26px; }
 .btn { margin-top: 44px; padding: 14px 30px; border: 1px solid var(--gold); border-radius: 40px; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ink); transition: background .3s, color .3s; }
