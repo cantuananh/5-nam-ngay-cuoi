@@ -36,7 +36,8 @@ body::before {
 img { display: block; max-width: 100%; }
 em { font-style: italic; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
-main { position: relative; z-index: 2; }
+html { overflow-x: hidden; }
+main { position: relative; z-index: 2; overflow-x: hidden; overflow-x: clip; }
 
 /* ============ GATE ============ */
 .gate {
@@ -193,6 +194,7 @@ body.ready .hero__content > *:nth-child(6) { transition-delay: 1.25s; }
 .hscroll__intro .chapter__num::after { background: rgba(217,195,155,.4); }
 .hscroll__intro h3 { font-family: var(--serif); font-weight: 300; font-style: italic; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; margin: 10px 0 14px; }
 .hscroll__intro p { font-size: .95rem; color: rgba(243,230,218,.72); }
+.hscroll__swipe { display: none; }
 .hscroll__track { display: flex; gap: 34px; padding: 0 6vw 0 calc(6vw + 420px); align-items: center; will-change: transform; margin-top: 8vh; }
 .film { flex: 0 0 auto; margin: 0; }
 .film .ph { height: 58vh; aspect-ratio: 2 / 3; background: #3a2d2b; }
@@ -416,13 +418,14 @@ body.dark-zone .dots a { border-color: var(--gold-soft); }
   .film .ph { height: 62vh; max-height: 520px; }
   .film:nth-child(n) { transform: none; }
   .hscroll__progress { display: none; }
+  .hscroll__intro p.hscroll__swipe { display: block; margin-top: 14px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-soft); animation: breathe 2.4s ease-in-out infinite; }
 
   .timeline::before { left: 18px; }
   .tl { grid-template-columns: 1fr; gap: 26px; padding-left: 36px; margin-bottom: 80px; }
   .tl::before { left: 18px; top: 10px; transform: translate(-50%, 0); width: 28px; height: 28px; }
   .tl:nth-child(odd) .tl__text { order: 0; }
   .tl:nth-child(even) .tl__text { text-align: left; }
-  .polas { min-height: 0; justify-content: flex-start; padding-left: 6px; }
+  .polas { min-height: 0; justify-content: flex-start; padding-left: 6px; max-width: 100%; }
   .pola { width: 64%; }
   .polas--1 .pola { width: 86%; }
 
