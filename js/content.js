@@ -198,11 +198,9 @@ window.CONTENT = {
   ],
 
   videos: [
-    { src: "videos/danh-trong.mp4", poster: "videos/danh-trong.jpg", date: "31 · 08 · 2025", cap: "Gạo đánh trống diễu hành" },
     { src: "videos/ngay-hoi-2-9.mp4", poster: "videos/ngay-hoi-2-9.jpg", date: "09 · 2025", cap: "Ngày hội 2/9 của nhà mình" },
     { src: "videos/lac-da.mp4", poster: "videos/lac-da.jpg", date: "03 · 2026", cap: "Bạn lạc đà lông xù" },
     { src: "videos/duong-thong.mp4", poster: "videos/duong-thong.jpg", date: "03 · 2026", cap: "Con đường thông lộng gió" },
-    { src: "videos/phong-rung-thong.mp4", poster: "videos/phong-rung-thong.jpg", date: "03 · 2026", cap: "Căn phòng nhìn ra rừng thông", wide: true },
     { src: "videos/hoang-hon-tren-may.mp4", poster: "videos/hoang-hon-tren-may.jpg", date: "10 · 03 · 2026", cap: "Hoàng hôn trên mây, chuyến bay về" },
     { src: "videos/xe-may-bay.mp4", poster: "videos/xe-may-bay.jpg", date: "05 · 2026", cap: "Gạo lái máy bay" }
   ],
