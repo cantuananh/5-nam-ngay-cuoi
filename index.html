@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Năm năm, một mái nhà · 19.12.2021 – 19.12.2026</title>
+  <meta name="description" content="Kỷ niệm 5 năm ngày cưới · 19.12.2021 – 19.12.2026" />
+  <meta name="theme-color" content="#f6efe6" />
+  <meta property="og:title" content="Năm năm, một mái nhà" />
+  <meta property="og:description" content="Kỷ niệm 5 năm ngày cưới · 19.12.2021 – 19.12.2026" />
+  <meta property="og:image" content="images/cuoi/c12.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Dancing+Script:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="images/cuoi/c12.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="locked">
+
+  <!-- ============ MÀN MỞ ĐẦU: PHONG THƯ ============ -->
+  <div id="gate" class="gate" role="dialog" aria-label="Thư mời">
+    <div class="gate__inner">
+      <p class="gate__date">19 · 12 · 2026</p>
+      <button class="envelope" id="openGate" aria-label="Mở thư">
+        <span class="envelope__back"></span>
+        <span class="envelope__card">
+          <span class="envelope__card-kicker">Chúc mừng</span>
+          <span class="envelope__card-line">5 năm ngày cưới</span>
+          <span class="envelope__card-sub">19.12.2021 – 19.12.2026</span>
+        </span>
+        <span class="envelope__front"></span>
+        <span class="envelope__flap"></span>
+        <span class="envelope__seal">5</span>
+      </button>
+      <p class="gate__to">Gửi vợ của anh</p>
+      <p class="gate__hint">Chạm vào phong thư để mở</p>
+      <p class="gate__wish">Yêu em rất nhiều ♥</p>
+    </div>
+  </div>
+
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <button id="music" class="music" aria-label="Bật/tắt nhạc" hidden>
+    <span class="music__bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <audio id="bgm" src="audio/nhac.mp3" loop preload="none"></audio>
+
+  <nav class="dots" aria-label="Mục lục">
+    <a href="#hero" data-label="Mở đầu"></a>
+    <a href="#ch1" data-label="Ngày cưới"></a>
+    <a href="#ch2" data-label="Gạo đến"></a>
+    <a href="#ch3" data-label="Những chuyến đi"></a>
+    <a href="#ch4" data-label="Gạo lớn"></a>
+    <a href="#today" data-label="Hôm nay"></a>
+    <a href="#letter" data-label="Lá thư"></a>
+  </nav>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <header id="hero" class="hero">
+      <picture class="hero__bg">
+        <source media="(max-width: 760px)" srcset="images/cuoi/c06.jpg" />
+        <img src="images/cuoi/c12.jpg" alt="Ảnh cưới của chúng mình" />
+      </picture>
+      <div class="hero__veil"></div>
+      <div class="hero__content">
+        <p class="hero__kicker">Kỷ niệm 5 năm ngày cưới</p>
+        <h1 class="hero__title"><span>Năm năm,</span> <em>một mái nhà</em></h1>
+        <p class="hero__dates"><span>19.12.2021</span><i></i><span>19.12.2026</span></p>
+        <div class="counter" aria-live="off">
+          <div><b id="cDays">0</b><small>ngày</small></div>
+          <div><b id="cHours">0</b><small>giờ</small></div>
+          <div><b id="cMins">0</b><small>phút</small></div>
+          <div><b id="cSecs">0</b><small>giây</small></div>
+        </div>
+        <p class="hero__note">…và vẫn đang tiếp tục đếm</p>
+      </div>
+      <a href="#prologue" class="scroll-cue" aria-label="Cuộn xuống"><span></span></a>
+    </header>
+
+    <!-- ============ LỜI MỞ ============ -->
+    <section id="prologue" class="prologue">
+      <div class="ornament reveal">❦</div>
+      <p class="prologue__lead reveal">Có những ngày trôi qua rất nhanh,<br />nhưng lại ở lại trong lòng rất lâu.</p>
+      <div class="prose reveal">
+        <p>Ngày <strong>19 tháng 12 năm 2021</strong>, anh nắm tay em trước mặt hai bên gia đình. Từ hôm ấy, chữ <em>“nhà”</em> với anh không còn là một nơi chốn nữa. Nhà là em.</p>
+        <p>Năm năm sau, anh ngồi lật lại từng tấm ảnh. Có tấm em mặc váy cưới trắng tinh, tóc vấn gọn gàng. Có tấm em tóc rối, áo nhàu, bế con giữa nửa đêm. Anh nhận ra tấm nào em cũng đẹp, chỉ là đẹp theo những cách rất khác nhau.</p>
+        <p>Trang này là cuốn album nhỏ anh làm tặng em. Em cứ lướt thật chậm thôi nhé.</p>
+      </div>
+      <p class="sign reveal">— Anh</p>
+    </section>
+
+    <!-- ============ CHƯƠNG I ============ -->
+    <section id="ch1" class="chapter">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">Chương I</span>
+        <h2>Ngày em mặc váy cưới</h2>
+        <p class="chapter__year">2021</p>
+      </header>
+      <div class="prose prose--center reveal">
+        <p>Anh vẫn nhớ hôm chụp ảnh cưới, em hỏi anh mãi: <em>“Em có đẹp không?”</em>. Anh chỉ gật đầu, vì lúc ấy anh không biết phải nói thế nào cho đủ.</p>
+        <p>Bây giờ anh nói lại nhé: hôm ấy em đẹp lắm. Đẹp đến mức anh quên cả cách tạo dáng, chỉ biết đứng nhìn em mà cười.</p>
+      </div>
+
+      <div id="weddingAlbum" class="album"></div>
+
+      <blockquote class="pullquote reveal">
+        <p>Người ta bảo cưới nhau là về chung một nhà.<br />Với anh, cưới em là <em>tìm thấy</em> nhà.</p>
+      </blockquote>
+    </section>
+
+    <!-- dải ảnh ngang -->
+    <section class="hscroll" id="hscroll">
+      <div class="hscroll__sticky">
+        <div class="hscroll__intro">
+          <span class="chapter__num">Những khoảnh khắc</span>
+          <h3>chẳng cần tạo dáng</h3>
+          <p>Có những tấm ảnh đẹp nhất lại là lúc thợ ảnh còn chưa kịp hô “cười lên nào”. Em cười, anh cười theo. Vậy thôi.</p>
+        </div>
+        <div class="hscroll__track" id="filmTrack"></div>
+        <div class="hscroll__progress"><span id="filmProgress"></span></div>
+      </div>
+    </section>
+
+    <!-- Thư số 1 -->
+    <section class="note-wrap">
+      <article class="note reveal">
+        <p class="note__label">Thư số 1</p>
+        <p class="note__to">Gửi cô dâu của năm 2021,</p>
+        <p>Em của ngày ấy chắc chưa biết rằng năm năm sau em sẽ trở thành một người mẹ. Em sẽ thức trắng nhiều đêm, sẽ ăn vội những bữa cơm nguội, sẽ quên cả chăm chút cho bản thân vì một sinh linh bé xíu.</p>
+        <p>Em của ngày ấy cũng chưa biết, có những hôm em sẽ mệt đến bật khóc mà chẳng nói với ai.</p>
+        <p>Nhưng anh biết. Anh thấy hết. Và anh muốn cảm ơn em, cô dâu của anh, vì đã dũng cảm bước vào cuộc đời anh cùng với tất cả những điều chưa biết ấy.</p>
+        <p class="note__sign">Chú rể của em</p>
+      </article>
+    </section>
+
+    <!-- ============ CHƯƠNG II ============ -->
+    <section id="ch2" class="chapter chapter--rose">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">Chương II</span>
+        <h2>Rồi Gạo đến</h2>
+        <p class="chapter__year">2 người → 3 người</p>
+      </header>
+      <div class="prose prose--center reveal">
+        <p>Rồi một ngày, nhà mình có thêm một tiếng khóc. Bé xíu, đỏ hỏn, và làm thay đổi tất cả.</p>
+        <p>Từ hôm ấy, anh gọi em là <em>“mẹ Gạo”</em> nhiều hơn gọi tên em. Từ hôm ấy, ảnh trong điện thoại của anh không còn là phong cảnh nữa, mà là con. Và người đứng phía sau con, lúc nào cũng là em.</p>
+      </div>
+      <div id="timeline" class="timeline"></div>
+    </section>
+
+    <!-- Thư số 2 -->
+    <section class="note-wrap">
+      <article class="note note--blue reveal">
+        <p class="note__label">Thư số 2</p>
+        <p class="note__to">Gạo ơi, khi nào con đủ lớn để đọc những dòng này…</p>
+        <p>Bố muốn con biết: mẹ con là người phụ nữ tuyệt vời nhất mà bố từng gặp.</p>
+        <p>Những tấm ảnh con xinh xắn thế kia là vì có mẹ dậy sớm buộc tóc, chọn váy, dỗ con ăn từng thìa cháo. Những đêm con ốm, người thức trắng là mẹ. Những ngày con cười, người cười to nhất cũng là mẹ.</p>
+        <p>Nên con thương mẹ thật nhiều nhé. Bố cũng vậy.</p>
+        <p class="note__sign">Bố của Gạo</p>
+      </article>
+    </section>
+
+    <!-- ============ CHƯƠNG III ============ -->
+    <section id="ch3" class="chapter">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">Chương III</span>
+        <h2>Ba người, những chuyến đi</h2>
+        <p class="chapter__year">2026</p>
+      </header>
+      <div class="prose prose--center reveal">
+        <p>Ngày xưa hai đứa đi chơi chỉ cần một chiếc balo. Giờ thì cả một vali toàn đồ của Gạo: bỉm, sữa, quần áo thay, đồ chơi, mũ nón…</p>
+        <p>Đi xa với con mệt hơn thật. Nhưng nhìn em dắt tay con chạy trên bãi cát, anh biết những chuyến đi bây giờ mới thật sự trọn vẹn.</p>
+      </div>
+      <div id="trips"></div>
+
+      <div class="videos">
+        <p class="videos__title reveal">Những thước phim nhỏ của nhà mình</p>
+        <p class="videos__hint reveal">Chạm để xem · vuốt ngang để xem tiếp</p>
+        <div id="videoRow" class="videos__row"></div>
+      </div>
+    </section>
+
+    <!-- ============ CHƯƠNG IV ============ -->
+    <section id="ch4" class="chapter chapter--rose">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">Chương IV</span>
+        <h2>Gạo lớn lên từng ngày</h2>
+        <p class="chapter__year">và mẹ thì lặng lẽ cho đi</p>
+      </header>
+      <div class="prose prose--center reveal">
+        <p>Mới hôm nào con còn ngồi chưa vững, giờ đã biết chạy, biết nhảy, biết làm nũng, biết đòi mẹ bế. Con lớn nhanh quá, nhanh đến mức có hôm anh giật mình nhận ra hình như mẹ con gầy đi một chút.</p>
+        <p>Mỗi ngày con lớn thêm là một ngày mẹ lặng lẽ cho đi thêm một chút. Anh thấy hết, em ạ.</p>
+      </div>
+      <div id="growing" class="masonry"></div>
+    </section>
+
+    <!-- ============ CHƯƠNG V: HÔM NAY ============ -->
+    <section id="today" class="chapter">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">Chương V</span>
+        <h2>Hôm nay</h2>
+        <p class="chapter__year">19 · 12 · 2026</p>
+      </header>
+      <div class="prose prose--center reveal">
+        <p>Năm năm sau ngày cưới, nhà mình ngồi quanh một chiếc bàn tròn. Một chiếc bánh kem trắng điểm những trái tim đỏ, tấm bảng nhỏ ghi <em>“Happy 5th Anniversary”</em>, tờ lịch lật đúng ngày 19.</p>
+        <p>Gạo ngồi giữa bố mẹ, được thơm cả hai bên má. Anh nhìn quanh bàn và nghĩ: năm năm trước, anh chỉ mong có em. Giờ thì anh có cả một gia đình.</p>
+      </div>
+      <div class="trip"><div id="todayGrid" class="mosaic reveal"></div></div>
+    </section>
+
+    <!-- ============ CON SỐ ============ -->
+    <section class="numbers">
+      <div class="numbers__grid">
+        <div class="reveal"><b data-count="5">0</b><span>năm</span></div>
+        <div class="reveal"><b data-count="60">0</b><span>tháng</span></div>
+        <div class="reveal"><b data-count="1826">0</b><span>ngày</span></div>
+        <div class="reveal"><b data-count="1">0</b><span>nàng công chúa</span></div>
+        <div class="reveal"><b>∞</b><span>lần anh thấy mình may mắn</span></div>
+      </div>
+    </section>
+
+    <!-- ============ LÁ THƯ ============ -->
+    <section id="letter" class="letter">
+      <header class="chapter__head reveal">
+        <span class="chapter__num">Lá thư</span>
+        <h2>Anh muốn nói với em</h2>
+      </header>
+
+      <div class="letter__stage" id="letterStage">
+        <button class="big-envelope reveal" id="openLetter" aria-label="Mở lá thư">
+          <span class="big-envelope__body"></span>
+          <span class="big-envelope__flap"></span>
+          <span class="big-envelope__seal">♥</span>
+          <span class="big-envelope__label">Chạm để mở thư</span>
+        </button>
+
+        <article class="paper" id="paper" aria-hidden="true">
+          <p class="paper__date">Ngày 19 tháng 12 năm 2026</p>
+          <div class="paper__body" id="paperBody">
+            <p>Vậy là chúng mình đã bên nhau tròn 5 năm kể từ ngày cưới rồi vợ nhỉ?</p>
+            <p>5 năm qua, cuộc sống có nhiều thay đổi, từ hai đứa mình giờ đã có thêm Gạo nữa rồi. Có thêm niềm vui, thêm trách nhiệm và cũng có không ít những lúc vất vả, lo toan.</p>
+            <p>Cảm ơn vợ vì đã luôn ở bên, cùng anh chăm lo cho gia đình và đồng hành trong những chặng đường vừa qua. Anh biết đôi khi anh vẫn còn nhiều thiếu sót, nhưng anh sẽ luôn cố gắng để trở thành một người chồng, người bố tốt hơn.</p>
+            <p>Chẳng mong điều gì quá lớn lao, chỉ mong gia đình mình luôn mạnh khỏe, bình an, vợ chồng luôn thấu hiểu, sẻ chia và thương yêu nhau. Còn công chúa nhỏ của bố mẹ thì hay ăn chóng lớn, ngoan ngoãn, thông minh, luôn vui vẻ và biết nghe lời ông bà, bố mẹ nhé!</p>
+            <p>Chúc mừng 5 năm ngày cưới của chúng mình! Cảm ơn vợ vì đã cùng anh xây dựng nên gia đình nhỏ này. ❤️</p>
+          </div>
+          <p class="paper__sign">Chồng của em</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ KẾT ============ -->
+    <section class="finale">
+      <div class="then-now">
+        <figure class="tn reveal">
+          <img src="images/cuoi/c23.jpg" alt="Năm 2021" loading="lazy" />
+          <figcaption><b>2021</b>Hai người</figcaption>
+        </figure>
+        <span class="tn__arrow reveal">→</span>
+        <figure class="tn reveal">
+          <img src="images/5-nam.jpg" alt="Kỷ niệm 5 năm ngày cưới, 19.12.2026" loading="lazy" />
+          <figcaption><b>2026</b>Ba người</figcaption>
+        </figure>
+      </div>
+      <h2 class="finale__title reveal">Chúc mừng<br /><em>5 năm ngày cưới</em></h2>
+      <p class="finale__text reveal">Hẹn em ở những trang tiếp theo:<br />năm thứ mười, thứ hai mươi, thứ năm mươi…</p>
+      <p class="finale__love reveal">Anh yêu em.</p>
+      <button class="btn reveal" id="toTop">Xem lại từ đầu ↑</button>
+      <p class="footer">19.12.2021 – 19.12.2026 · Làm bằng tất cả tình thương</p>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb__close" aria-label="Đóng">×</button>
+    <button class="lb__prev" aria-label="Ảnh trước">‹</button>
+    <figure class="lb__fig">
+      <img id="lbImg" alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb__next" aria-label="Ảnh sau">›</button>
+    <span class="lb__count" id="lbCount"></span>
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/fireworks.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

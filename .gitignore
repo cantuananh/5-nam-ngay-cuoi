@@ -1,0 +1,5 @@
+anh/
+.DS_Store
+node_modules/
+.vercel
+/download*.jpeg
